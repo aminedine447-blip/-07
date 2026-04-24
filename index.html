@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>متجر كتب</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Tahoma", sans-serif;
+      background: url('library-background.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      background: rgba(0,0,0,0.7);
+      padding: 20px;
+    }
+    header h1 {
+      font-size: 36px;
+      margin: 0;
+    }
+    header p {
+      font-size: 18px;
+      margin: 5px 0 0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(0,0,0,0.8);
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .logo {
+      margin: 40px auto;
+    }
+    .section {
+      background: rgba(0,0,0,0.6);
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      border-radius: 10px;
+    }
+    .orange-box {
+      background: orange;
+      color: black;
+      padding: 15px;
+      margin: 10px auto;
+      border-radius: 8px;
+      width: 60%;
+    }
+    .book {
+      background: rgba(255,255,255,0.1);
+      margin: 20px auto;
+      padding: 15px;
+      border-radius: 8px;
+      width: 70%;
+    }
+    .book img {
+      max-width: 200px;
+      display: block;
+      margin: 10px auto;
+    }
+    .reviews {
+      background: rgba(0,0,0,0.7);
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>متجر كتب</h1>
+    <p>منصة لبيع ومشاركة الروايات</p>
+  </header>
+
+  <nav>
+    <a href="#about">من نحن</a>
+    <a href="#books">الكتب</a>
+    <a href="#reviews">المراجعات</a>
+  </nav>
+  <div class="logo">
+    <img src="011.jpg" alt="شعار المنصة" width="150">
+  </div>
+
+  <div class="section">
+    <h2>أبرز العناوين</h2>
+    <p> رواية الرماد الأبيض (اميمة)</p>
+    <p>رواية الصراع بين الواقع والخيال (أمين)</p>
+    <p> رواية انشقاق بين الحلم والحقيقة (امين)</p>
+    <p> كتاب غير تفكيرك تتغير حياتك (بشرى)</p>
+    <p>رواية حين تسقط القصور في عشق المافيا (بشرى)</p>
+  </div>
+
+  <div id="about" class="section">
+    <h2>من نحن</h2>
+    <p>نحن منصة لبيع الكتب والروايات وتوفير أفضل الموارد التعليمية</p>
+    <div class="-box">
+      <h3>رؤيتنا</h3>
+      <p>أن نصبح المنصة الأولى في توفير الكتب في العالم العربي بجودة عالية وسعر مناسب</p>
+    </div>
+    <h3>إنجازاتنا</h3>
+    <p>50 كتاب - 100 عميل - 30 طلبية</p>
+    <h3>فريق العمل</h3>
+    <p>أمين - كاتب | أميمة - كاتبة | بشرى - رائدة أعمال</p>
+    <h3>تواصل معنا</h3>
+    <p>Book Club على إنستقرام</p>
+  </div>
+
+  <div id="books" class="section">
+    <h2>الكتب</h2>
+
+    <div class="book">
+      <h3>غير افكارك تتغير حياتك</h3>
+      <p>تصنيف: تنمية بشرية تطوير الذات </p>
+      <p>التقييم: 4.5</p>
+     
+      <img src="015.jpg" alt="غلاف الكتاب">
+    </div>
+
+    <div class="book">
+      <h3>حين تسقط القصور في عشق المافيا</h3>
+      <p>التصنيف : رمانسية دراما جريمة</p>
+      <p>التقييم: 4.6</p>
+    
+      <img src="016.jpg" alt="غلاف الرواية">
+    </div>
+
+    <div class="book">
+      <h3>الصراع بين الواقع والخيال</h3>
+      <p>التصنيف: فانتازيا - دراما - رعب</p>
+      <p>التقييم: 4.5</p>
+    
+      <img src="012.png" alt="غلاف الرواية">
+    </div>
+
+    <div class="book">
+      <h3>مملكة الرماد الأبيض</h3>
+      <p>التصنيف: فانتازيا - دراما - رعب</p>
+      <p>التقييم: 4.7</p>
+ 
+      <img src="017.jpg" alt="غلاف الرواية">
+    </div>
+  </div>
+
+</body>
+</html>
